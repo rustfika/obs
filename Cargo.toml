@@ -49,7 +49,7 @@ bytes = "1"
 
 # TUI
 ratatui = "0.28"
-crossterm = "0.28"
+crossterm = "0.29"
 
 # Misc
 regex = "1"
