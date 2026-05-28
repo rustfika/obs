@@ -1,0 +1,28 @@
+version: 2
+updates:
+  # Cargo dependencies — weekly, grouped to avoid PR storms
+  - package-ecosystem: cargo
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    groups:
+      # Patch + minor updates lumped into one PR
+      minor:
+        update-types: [minor, patch]
+      # Major updates one-per-PR for review
+      tokio-stack:
+        patterns:
+          - "tokio*"
+          - "async-*"
+          - "futures*"
+      serde-stack:
+        patterns:
+          - "serde*"
+
+  # GitHub Actions
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

@@ -1,0 +1,30 @@
+[package]
+name = "obs-tls"
+version = "0.1.0"
+description = "TLS 1.2/1.3 decryption via SSLKEYLOGFILE for the obs observation library family"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+categories = ["network-programming", "cryptography"]
+keywords = ["tls", "keylog", "sslkeylogfile", "decrypt"]
+
+[dependencies]
+obs-core = { version = "0.1", path = "../obs-core" }
+
+anyhow.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+bytes.workspace = true
+hex.workspace = true
+notify.workspace = true
+
+aes-gcm.workspace = true
+chacha20poly1305.workspace = true
+hkdf.workspace = true
+sha2.workspace = true
+
+[dev-dependencies]
+insta.workspace = true
+pretty_assertions.workspace = true

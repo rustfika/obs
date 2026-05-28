@@ -1,0 +1,32 @@
+[package]
+name = "obs-render"
+version = "0.1.0"
+description = "Pluggable output rendering (human/JSON/NDJSON/pcapng) for the obs library family"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+categories = ["command-line-interface", "rendering"]
+keywords = ["output", "json", "pcapng", "color"]
+
+[dependencies]
+obs-core = { version = "0.1", path = "../obs-core" }
+
+anyhow.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+bytes.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+# color
+nu-ansi-term = "0.50"
+supports-color = "3"
+
+# pcapng (P2)
+pcap-file = "2"
+
+[dev-dependencies]
+insta.workspace = true
+pretty_assertions.workspace = true

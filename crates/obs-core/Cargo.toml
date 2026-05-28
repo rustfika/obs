@@ -1,0 +1,22 @@
+[package]
+name = "obs-core"
+version = "0.1.0"
+description = "Shared event types and primitives for the obs observation library family"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+categories = ["network-programming", "data-structures"]
+keywords = ["packet", "observability", "events"]
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+bytes.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+insta.workspace = true
+pretty_assertions.workspace = true

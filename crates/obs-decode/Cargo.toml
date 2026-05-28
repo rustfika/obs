@@ -1,0 +1,29 @@
+[package]
+name = "obs-decode"
+version = "0.1.0"
+description = "Protocol decoding and TCP reassembly for the obs observation library family"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+categories = ["network-programming", "parsing"]
+keywords = ["packet", "tcp", "reassembly", "http", "decoder"]
+
+[dependencies]
+obs-core    = { version = "0.1", path = "../obs-core" }
+obs-capture = { version = "0.1", path = "../obs-capture" }
+
+anyhow.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+bytes.workspace = true
+etherparse.workspace = true
+httparse = "1"
+memchr.workspace = true
+hex.workspace = true
+
+[dev-dependencies]
+insta.workspace = true
+pretty_assertions.workspace = true
+pcap.workspace = true

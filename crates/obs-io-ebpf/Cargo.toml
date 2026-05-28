@@ -1,0 +1,27 @@
+[package]
+name = "obs-io-ebpf"
+version = "0.1.0"
+description = "eBPF block layer tracepoint program for iop"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/rustfika/obs"
+publish = false
+
+[dependencies]
+aya-ebpf = "0.1"
+aya-log-ebpf = "0.1"
+
+[[bin]]
+name = "obs-io-ebpf"
+path = "src/main.rs"
+
+[profile.dev]
+opt-level = 3
+debug = false
+debug-assertions = false
+overflow-checks = false
+
+[profile.release]
+lto = true
+panic = "abort"
+codegen-units = 1

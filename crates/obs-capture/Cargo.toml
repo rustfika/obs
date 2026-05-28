@@ -1,0 +1,29 @@
+[package]
+name = "obs-capture"
+version = "0.1.0"
+description = "Pluggable packet capture backends for the obs observation library family"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+categories = ["network-programming"]
+keywords = ["packet", "pcap", "capture", "af-packet"]
+
+[dependencies]
+obs-core = { version = "0.1", path = "../obs-core" }
+
+anyhow.workspace = true
+thiserror.workspace = true
+async-trait.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+bytes.workspace = true
+pcap.workspace = true
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "0.2"
+nix = { version = "0.29", features = ["socket", "net", "uio", "mman"] }
+
+[dev-dependencies]
+tokio.workspace = true
