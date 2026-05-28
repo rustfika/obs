@@ -67,7 +67,7 @@ sha2 = "0.10"
 hex = "0.4"
 
 # IO
-notify = "6"           # SSLKEYLOGFILE watch
+notify = "8"           # SSLKEYLOGFILE watch
 memchr = "2"           # Fast byte scanning
 
 # Test
